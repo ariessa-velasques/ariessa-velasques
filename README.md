@@ -1,54 +1,66 @@
-```diff
-@@ Fullstack Developer & Game Designer in the making @@
+<p><img src="Pep.png" width="828" alt="A frog coding late at night in a cozy room with a city view"></p>
 
-+ Software Engineering student at UNIPAMPA 🇧🇷
-- Powered by rhythm games, cats 🐱 and frogs 🐸
-! Building with TypeScript, Python, Lua and Ren'Py
-# Exploring Visual Novels, RPGs and interactive worlds
-```
----
+<p>
+<a href="https://www.linkedin.com/in/ariessa-velasques/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/link-linkedin-dark.svg"><img src="profile/link-linkedin-light.svg" width="412" alt="LinkedIn"></picture></a>
+<a href="https://github.com/ariessa-velasques/prototipo-vn-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/link-github-dark.svg"><img src="profile/link-github-light.svg" width="412" alt="VN Engine repository"></picture></a>
+</p>
 
-### 🚀 Featured Project
+## <picture><source media="(prefers-color-scheme: dark)" srcset="profile/section-about-dark.svg"><img src="profile/section-about-light.svg" width="344" alt="About"></picture>
 
-**No-Code Engine for Visual Novel Creation** — Capstone Project in Software Engineering (UNIPAMPA)
+Hi! I'm **Ariessa**, a Software Engineering student at **UNIPAMPA** 🇧🇷 on my way to becoming a **fullstack developer and game designer**. I build with TypeScript, Python, Lua and Ren'Py, and I love exploring **visual novels, RPGs and interactive worlds**. When I'm not coding, I'm probably failing a hard chart in some rhythm game, surrounded by cats 🐱 and frogs 🐸.
 
-A desktop tool (Electron + React) that lets writers build entire visual novels through a graphical interface, no code required: visual scene editing, a character roster with expressions, and a node-graph branching editor (React Flow) to build multi-path stories. The finished game exports as a standalone executable for Windows, Linux or macOS.
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/about-studying-dark.svg"><img src="profile/about-studying-light.svg" width="412" alt="Studying: Software Engineering (UNIPAMPA, Brazil)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/about-building-dark.svg"><img src="profile/about-building-light.svg" width="412" alt="Building: No-code visual novel engine (capstone project, Electron + React)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/about-playing-dark.svg"><img src="profile/about-playing-light.svg" width="412" alt="Powered by: rhythm games"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/about-loving-dark.svg"><img src="profile/about-loving-light.svg" width="412" alt="Also: cats and frogs, the official office mascots"></picture>
+</p>
 
-🔗 [View repository](https://github.com/ariessa-velasques/prototipo-vn-engine)
+## <picture><source media="(prefers-color-scheme: dark)" srcset="profile/section-project-dark.svg"><img src="profile/section-project-light.svg" width="441" alt="Featured project"></picture>
 
-### 🛠️ Development
+<a href="https://github.com/ariessa-velasques/prototipo-vn-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/project-vn-engine-dark.svg"><img src="profile/project-vn-engine-light.svg" width="828" alt="No-Code Visual Novel Engine. A desktop tool that lets writers build entire visual novels without code: scene editor, character roster with expressions and a node-graph editor for branching stories. Exports a standalone game for Windows, Linux and macOS. Electron, React, TypeScript, React Flow"></picture></a>
 
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Electron](https://img.shields.io/badge/electron-%2347848F.svg?style=for-the-badge&logo=electron&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/postgresql-4169e1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+## <picture><source media="(prefers-color-scheme: dark)" srcset="profile/section-stack-dark.svg"><img src="profile/section-stack-light.svg" width="387" alt="Stack"></picture>
 
-### 🔍 QA & Testing
+**🛠️ Development**
 
-![Selenium](https://img.shields.io/badge/-Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
-![Playwright](https://img.shields.io/badge/-Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![JUnit](https://img.shields.io/badge/-JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/stack-typescript-dark.svg"><img src="profile/stack-typescript-light.svg" width="100" alt="TypeScript"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/stack-react-dark.svg"><img src="profile/stack-react-light.svg" width="100" alt="React"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/stack-nodedotjs-dark.svg"><img src="profile/stack-nodedotjs-light.svg" width="100" alt="Node.js"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/stack-electron-dark.svg"><img src="profile/stack-electron-light.svg" width="100" alt="Electron"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/stack-supabase-dark.svg"><img src="profile/stack-supabase-light.svg" width="100" alt="Supabase"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/stack-postgresql-dark.svg"><img src="profile/stack-postgresql-light.svg" width="100" alt="PostgreSQL"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/stack-docker-dark.svg"><img src="profile/stack-docker-light.svg" width="100" alt="Docker"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/stack-redis-dark.svg"><img src="profile/stack-redis-light.svg" width="100" alt="Redis"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/stack-python-dark.svg"><img src="profile/stack-python-light.svg" width="100" alt="Python"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/stack-openjdk-dark.svg"><img src="profile/stack-openjdk-light.svg" width="100" alt="Java"></picture>
+</p>
 
-### 🎮 Game Dev & Creative
+**🔍 QA & Testing**
 
-![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
-![Roblox Studio](https://img.shields.io/badge/Roblox_Studio-000000?style=for-the-badge&logo=roblox&logoColor=white)
-![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white)
-![Ren'Py](https://img.shields.io/badge/Ren'Py-FF7F7F?style=for-the-badge&logo=renpy&logoColor=white)
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/stack-selenium-dark.svg"><img src="profile/stack-selenium-light.svg" width="100" alt="Selenium"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/stack-playwright-dark.svg"><img src="profile/stack-playwright-light.svg" width="100" alt="Playwright"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/stack-junit5-dark.svg"><img src="profile/stack-junit5-light.svg" width="100" alt="JUnit"></picture>
+</p>
 
-### 🤖 AI in my workflow
+**🎮 Game Dev & Creative**
 
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/stack-unity-dark.svg"><img src="profile/stack-unity-light.svg" width="100" alt="Unity"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/stack-robloxstudio-dark.svg"><img src="profile/stack-robloxstudio-light.svg" width="100" alt="Roblox"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/stack-lua-dark.svg"><img src="profile/stack-lua-light.svg" width="100" alt="Lua"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/stack-renpy-dark.svg"><img src="profile/stack-renpy-light.svg" width="100" alt="Ren'Py"></picture>
+</p>
 
-### 📫 Let's Talk
+**🤖 AI in my workflow**
 
-Feel free to connect and exchange ideas!
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/stack-claude-dark.svg"><img src="profile/stack-claude-light.svg" width="100" alt="Claude"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/stack-openai-dark.svg"><img src="profile/stack-openai-light.svg" width="100" alt="OpenAI"></picture>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&style=for-the-badge)](https://www.linkedin.com/in/ariessa-velasques/)
+## <picture><source media="(prefers-color-scheme: dark)" srcset="profile/section-contact-dark.svg"><img src="profile/section-contact-light.svg" width="409" alt="Contact"></picture>
+
+Want to talk about games, visual novels, web dev or anything frog-related? Find me on [LinkedIn](https://www.linkedin.com/in/ariessa-velasques/) — feel free to connect and exchange ideas! 🐸
